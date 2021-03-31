@@ -4,6 +4,7 @@ Ideas:
 
 I'd like to have a sequence of apps stepping through the astronomical models of the ages:
 
+- Sundials
 - Antikythera device
 - Ptolemy's https://en.wikipedia.org/wiki/Armillary_sphere
 - Astrolabe
