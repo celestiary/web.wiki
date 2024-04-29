@@ -14,6 +14,6 @@ I'd like to have a sequence of apps stepping through the astronomical models of 
 - Hubble's work with the Hooker Telescope at Mt. Wilson
 
 ## Games
-Web games that might use realistic orbital and star models
+Games that might use realistic orbital and star models
 
 https://reentrygame.com/
